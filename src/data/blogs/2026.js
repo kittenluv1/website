@@ -1,8 +1,28 @@
 export default [
   {
+    date: "12/5",
+    title: "begging for crumbs",
+    content: `grr i've been so busy i haven't been able to write or have anything interesting to write about. i didn't even do a thanksgiving article this year bcs i'm really not feeling all that grateful right now. tbh. i'm really tired... in the past i would have been so stressed but now i'm just tired. and it's not like i'm way busier this year than i have been in the past but i'm just like long term tired. 
+
+i just want to have a job so i can lie flat in peace. and the thing is i know i'm gonna lie flat either way but i won't have peace if i don't have that baseline. i'm scared of things getting bad again if this doesn't go well for me... 
+
+idk i want to believe that having a job won't save me. it shouldn't. and the whole point of getting a job is that life continues outside of work. like right now. but i can't feel safe, i can't feel like my work for the last 12 years to achieve this one thing is done until i can prove that it's amounted to something... 
+
+like omfg i want to work. i want to give all my time and energy to some company and i know i would do a good job at it. and i already just work all day anyways i just want to be paid for it. it's kind of insane atp we have to beg to even just be a cog in the machine. there was no escaping it in the end`,
+  },
+  {
+    date: "12/4",
+    title: "question your sexuality",
+    content: `you should question your gender, just like how you should question all of your beliefs. how can you know your own beliefs if you never question them? how can your beliefs be your own if they're just whatever someone told you to believe? how can you know who you are if someone just told you who you are? 
+
+idk i've been trying to question a lot more of my own beliefs recently. what is my gender - it's definitely not as simple as i was always implicitly told it was - and what do i value about myself and other people. why do i aspire for a certain definition of success, and why do i want the things that i want. 
+
+it feels counterproductive to think about these things sometimes, instead of ruminating on abstract personal reflections i could be doing work and exploring those desires in the real world. but it's also important to take a step back and question why i even do the work that i'm doing, and if i succeed in my current goals, will i really even feel like i got what i wanted. `,
+  },
+  {
     date: "12/1",
     title: "experience interviewing for [three letter company]",
-    content: `the first round with the eng manager was super chill, while i was answering the first interview he was literally like, 'this is gonna be one of those interviews'. bcs he saw cog sci on my resume so he wasn't expecting me to have cs experience (his words). so the problems he gave were like pretty trivial and i got thru them with super quickly. i got to have a good conversation with him about his role though i feel like out of everyone his answers were the most candid. the second round was like a ui critique with a pm and i tried to ask for her preferences as the 'designer' like for the sake of our roleplay and she was like no i want to hear your thoughts so i feel like i just rambled on for the rest of the interview. err hopefully i made sense tho. 
+    content: `the first round with the eng manager was super chill, while i was answering the first question he was literally like, 'oh this is gonna be one of those interviews'. bcs he saw cog sci on my resume so he wasn't expecting me to have cs experience (his words). so the problems he gave were like pretty trivial and i got thru them quickly. i got to have a good conversation with him about his role though i feel like out of everyone his answers were the most candid. the second round was like a ui critique with a pm and i tried to ask for her preferences as the 'designer' like for the sake of our roleplay and she was like no i want to hear your thoughts so i feel like i just rambled on for the rest of the interview. err hopefully i made sense tho. 
 
 i went to lunch with two pm's from the team and they were super cool. we had korean food and i got kimchi fried rice and we all had like half the meal left over cus the portions were so large. i forgot my leftovers at [the company] tho i'm actually so sad about that. but they were really cool. i felt like i could relate to them about the new grad experience more and i got to talk to them and connect with them as people more than like a regular formal interview so it was really nice. it felt like a first day at work. and lunch was paid for :P they told me about how the pm's all play dungeons & dragons together on tuesdays after work and that's actually like so cool i wish they would hire me T-T
 
